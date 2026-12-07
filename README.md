@@ -2,6 +2,10 @@
 
 # Laravel Go Webhook Signatures
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-webhook-signatures?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-webhook-signatures/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-webhook-signatures/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-webhook-signatures/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-webhook-signatures?style=flat-square)](LICENSE.md)
+
 Webhook signature verification for [Laravel for Go](https://go.laravel.com): GitHub, Mailgun, Postmark, Resend (Svix), SendGrid and AWS SNS, either directly or with a route middleware that answers `403` when the signature doesn't hold.
 
 Go port of [jeffersongoncalves/laravel-webhook-signatures](https://github.com/jeffersongoncalves/laravel-webhook-signatures). Standard library crypto only. An empty secret always fails (fail closed).
